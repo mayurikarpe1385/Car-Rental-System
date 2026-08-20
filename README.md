@@ -1,10 +1,10 @@
-🚗 Car Rental System
+# **🚗 Car Rental System**
 
 A web-based **Car Rental System** developed using **Java JSP, Servlets, JDBC, HTML, CSS, and Microsoft SQL Server**. The system allows customers to register, log in, browse available cars, make bookings, manage payments, and view booking history. An admin panel is provided to manage cars, customers, bookings, payments, and reports.
 
-✨ Features
+## ✨ Features
 
-👤 Customer
+### 👤 Customer
 
 * User Registration & Login
 * Browse Available Cars
@@ -15,7 +15,7 @@ A web-based **Car Rental System** developed using **Java JSP, Servlets, JDBC, HT
 * Cancel Booking
 * Logout
 
-🔐 Admin
+### 🔐 Admin
 
 * Admin Login
 * Admin Dashboard
@@ -27,7 +27,7 @@ A web-based **Car Rental System** developed using **Java JSP, Servlets, JDBC, HT
 * View Reports
 * View Dashboard Statistics
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 * **Java**
 * **JSP (JavaServer Pages)**
@@ -40,7 +40,7 @@ A web-based **Car Rental System** developed using **Java JSP, Servlets, JDBC, HT
 * **Eclipse IDE**
 * **Font Awesome**
 
-📂 Project Structure
+## 📂 Project Structure
 
 ```text
 CarRentalSystem/
@@ -62,29 +62,32 @@ CarRentalSystem/
 ├── .classpath
 └── .project
 ```
-🗄️ Database
+
+## 🗄️ Database
 
 This project uses **Microsoft SQL Server** with the database name **CarRental**.
 
 The application connects to the database using **JDBC**.
 
 Before running the project, configure your SQL Server connection details in `DBConnection.java`.
-▶️ How to Run
+
+## ▶️ How to Run
 
 1. Install **JDK** and **Apache Tomcat**.
 2. Install **Microsoft SQL Server**.
 3. Create the `CarRental` database.
 4. Configure the database connection in:
 
-   ```text
-   src/main/java/com/carrental/dao/DBConnection.java
-   ```
+```text
+src/main/java/com/carrental/dao/DBConnection.java
+```
+
 5. Open the project in **Eclipse**.
 6. Configure the project with **Apache Tomcat**.
 7. Start the Tomcat server.
 8. Open the application in your browser.
 
-🌐 Main Pages
+## 🌐 Main Pages
 
 * Home Page
 * About Page
@@ -103,13 +106,14 @@ Before running the project, configure your SQL Server connection details in `DBC
 * Admin Payments
 * Admin Reports
 
-🎯 Objective
+## 🎯 Objective
 
 The main objective of this project is to provide an easy-to-use online platform for **car rental management**, reducing manual work and allowing customers and administrators to manage rental operations efficiently.
 
+## 👩‍💻 Author
 
-👩‍💻 Author    Mayuri Karpe
+**Mayuri Karpe**
 
-----
+---
 
 ⭐ If you find this project useful, consider giving it a star!
